@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Here is the HTML5 code for the form, using standard, modern HTML elements and attributes.
+
+HTML
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+
+    <form>
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            <div>
+                <label for="first-name">FIRST NAME</label>
+                <input type="text" id="first-name" name="first_name" maxlength="30" pattern="[a-zA-Z\s]{1,30}" placeholder="(max 30 characters a-z and A-Z)" required>
+            </div>
+
+            <div>
+                <label for="last-name">LAST NAME</label>
+                <input type="text" id="last-name" name="last_name" maxlength="30" pattern="[a-zA-Z\s]{1,30}" placeholder="(max 30 characters a-z and A-Z)" required>
+            </div>
+
+            <div>
+                <label>DATE OF BIRTH</label>
+                <label for="dob-day">Day:</label>
+                <select id="dob-day" name="dob_day" required>
+                    <option value="" disabled selected>Day</option>
+                    </select>
+                <label for="dob-month">Month:</label>
+                <select id="dob-month" name="dob_month" required>
+                    <option value="" disabled selected>Month</option>
+                    </select>
+                <label for="dob-year">Year:</label>
+                <select id="dob-year" name="dob_year" required>
+                    <option value="" disabled selected>Year</option>
+                    </select>
+            </div>
+
+            <div>
+                <label for="email">EMAIL ID</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div>
+                <label for="mobile">MOBILE NUMBER</label>
+                <input type="tel" id="mobile" name="mobile_number" pattern="\d{10}" maxlength="10" placeholder="(10 digit number)" required>
+            </div>
+
+            <div>
+                <label>GENDER</label>
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+             <div>
+                <label for="address">ADDRESS</label>
+                <textarea id="address" name="address" rows="4" cols="50" required></textarea>
+            </div>
+
+            <div>
+                <label for="city">CITY</label>
+                <input type="text" id="city" name="city" maxlength="30" pattern="[a-zA-Z\s]{1,30}" placeholder="(max 30 characters a-z and A-Z)" required>
+            </div>
+
+            <div>
+                <label for="pin-code">PIN CODE</label>
+                <input type="text" id="pin-code" name="pin_code" pattern="\d{6}" maxlength="6" placeholder="(6 digit number)" required>
+            </div>
+
+            <div>
+                <label for="state">STATE</label>
+                <input type="text" id="state" name="state" maxlength="30" pattern="[a-zA-Z\s]{1,30}" placeholder="(max 30 characters a-z and A-Z)" required>
+            </div>
+
+            <div>
+                <label for="country">COUNTRY</label>
+                <input type="text" id="country" name="country" value="India" readonly>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Hobbies</legend>
+            <div>
+                <label>HOBBIES</label>
+                <input type="checkbox" id="drawing" name="hobbies[]" value="Drawing">
+                <label for="drawing">Drawing</label>
+
+                <input type="checkbox" id="singing" name="hobbies[]" value="Singing">
+                <label for="singing">Singing</label>
+
+                <input type="checkbox" id="dancing" name="hobbies[]" value="Dancing">
+                <label for="dancing">Dancing</label>
+
+                <input type="checkbox" id="sketching" name="hobbies[]" value="Sketching">
+                <label for="sketching">Sketching</label>
+
+                <label for="others-hobby">Others</label>
+                <input type="text" id="others-hobby" name="others_hobby">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>QUALIFICATION</legend>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Sl.No.</th>
+                        <th>Examination</th>
+                        <th>Board</th>
+                        <th>Percentage</th>
+                        <th>Year of Passing</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Class X</td>
+                        <td><input type="text" name="board_x" maxlength="10" required></td>
+                        <td><input type="number" name="perc_x" step="0.01" min="0" max="100" placeholder="(upto 2 decimal)" required></td>
+                        <td><input type="text" name="year_x" pattern="\d{4}" maxlength="4" required></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Class XII</td>
+                        <td><input type="text" name="board_xii" maxlength="10"></td>
+                        <td><input type="number" name="perc_xii" step="0.01" min="0" max="100" placeholder="(upto 2 decimal)"></td>
+                        <td><input type="text" name="year_xii" pattern="\d{4}" maxlength="4"></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Graduation</td>
+                        <td><input type="text" name="board_grad" maxlength="10"></td>
+                        <td><input type="number" name="perc_grad" step="0.01" min="0" max="100" placeholder="(upto 2 decimal)"></td>
+                        <td><input type="text" name="year_grad" pattern="\d{4}" maxlength="4"></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Masters</td>
+                        <td><input type="text" name="board_master" maxlength="10"></td>
+                        <td><input type="number" name="perc_master" step="0.01" min="0" max="100" placeholder="(upto 2 decimal)"></td>
+                        <td><input type="text" name="year_master" pattern="\d{4}" maxlength="4"></td>
+                    </tr>
+                </tbody>
+            </table>
+            <small style="display: block; margin-top: 5px;">
+                <span style="padding-left: 200px;">(10 char max)</span>
+                <span style="padding-left: 100px;">(upto 2 decimal)</span>
+            </small>
+        </fieldset>
+
+        <fieldset>
+            <legend>COURSES APPLIED FOR</legend>
+            <div>
+                <input type="radio" id="bca" name="course" value="BCA" required>
+                <label for="bca">BCA</label>
+                <input type="radio" id="bcom" name="course" value="B.Com">
+                <label for="bcom">B.Com</label>
+                <input type="radio" id="bsc" name="course" value="B.Sc">
+                <label for="bsc">B.Sc</label>
+                <input type="radio" id="ba" name="course" value="B.A">
+                <label for="ba">B.A</label>
+            </div>
+        </fieldset>
+
+        <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+<h1>second</h1>
+<table border="1" style="width: 80%; border-collapse: collapse; background-color: #00FFC0; border: 5px solid #000;">
+        
+        <thead>    
+            <tr>
+                <th colspan="10" style="background-color: #00FFC0; color: #000; padding: 10px; font-size: 1.5em; border: none;">MarkSheet Of 2077</th>
+            </tr>
+        </thead>
+        
+        <tbody>
+            <tr style="font-weight: bold; background-color: #00FFC0; color: #000;">
+                <td rowspan="3" style="width: 5%; padding: 5px;">S.No.</td>
+                <td rowspan="3" style="width: 15%; padding: 5px;">Name</td>
+                <td colspan="6" style="padding: 5px;">Subject</td>
+                <td rowspan="3" style="width: 5%; padding: 5px;">Total</td>
+            </tr>
+
+            <tr style="font-weight: bold; background-color: #00FFC0; color: #000;">
+                <td colspan="2" style="padding: 5px;">Science</td>
+                <td colspan="2" style="padding: 5px;">Social</td>
+                <td colspan="2" style="padding: 5px;">Computer</td>
+            </tr>
+
+            <tr style="font-weight: bold; background-color: #00FFC0; color: #000;">
+                <td colspan="6" style="padding: 5px;">Marks</td>
+            </tr>
+            
+            <tr style="font-weight: bold; background-color: #00FFC0; color: #000;">
+                <td style="padding: 5px; visibility: hidden;">S.No.</td> <td style="padding: 5px; visibility: hidden;">Name</td> <td style="padding: 5px;">Internal</td>
+                <td style="padding: 5px;">Final</td>
+                <td style="padding: 5px;">Internal</td>
+                <td style="padding: 5px;">Final</td>
+                <td style="padding: 5px;">Internal</td>
+                <td style="padding: 5px;">Final</td>
+                <td style="padding: 5px; visibility: hidden;">Total</td> </tr>
+            
+            <tr>
+                <td>1.</td>
+                <td>Bikash</td>
+                <td>10</td>
+                <td>12</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>50</td>
+            </tr>
+            <tr>
+                <td>2.</td>
+                <td>Bikesh</td>
+                <td>10</td>
+                <td>12</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>50</td>
+            </tr>
+            <tr>
+                <td>3.</td>
+                <td>Avinash</td>
+                <td>10</td>
+                <td>12</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>50</td>
+            </tr>
+            <tr>
+                <td>4.</td>
+                <td>Ram</td>
+                <td>10</td>
+                <td>12</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>50</td>
+            </tr>
+            <tr>
+                <td>5.</td>
+                <td>Abdul</td>
+                <td>10</td>
+                <td>12</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>43</td>
+                <td>50</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td colspan="10" style="text-align: center; padding: 10px;">Total</td>
+            </tr>
+            
+            <tr>
+                <td colspan="10" style="text-align: center; padding: 10px; font-style: italic;">Coded By: (:-Mr. Mack:-)</td>
+            </tr>
+        </tbody>
+    </table>
+         <h3 style="text-align: center;">BIHAR SCHOOL EXAMINATION BOARD, PATNA</h3>
+    <h4 style="text-align: center;">MARKS SHEET OF SECONDARY SCHOOL EXAMINATION 2005</h4>
+
+    <table border="1" style="width: 100%; border-collapse: collapse; text-align: center;">
+        <tbody>
+            <tr>
+                <td colspan="4" style="text-align: left; padding: 5px;">S. NO. 00338463</td>
+                <td colspan="10" style="text-align: right; padding: 5px;">ANNUAL EXAMINATION</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td colspan="2">ROLL CODE</td>
+                <td colspan="2">ROLL NO.</td>
+                <td colspan="6">NAME OF THE STUDENT</td>
+                <td colspan="4">DATE OF BIRTH</td>
+            </tr>
+
+            <tr>
+                <td colspan="2">02890</td>
+                <td colspan="2">0386</td>
+                <td colspan="6">GOPAL KUMAR</td>
+                <td colspan="4">15/10/1990</td>
+            </tr>
+
+            <tr>
+                <td colspan="14" style="text-align: left; padding: 5px; font-weight: bold;">SCHOOL NAME - M.A.A. HIGH SCHOOL JALALABAD MUNGER</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td colspan="4">LANGAUGE</td>
+                <td colspan="10">SCIENCE</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td colspan="2">SUBJECT</td>
+                <td>HIN</td>
+                <td>SNS</td>
+                <td>MATH</td>
+                <td colspan="2">PHYSICS</td>
+                <td>TOTAL</td>
+                <td colspan="2">CHEMISTRY</td>
+                <td>TOTAL</td>
+                <td colspan="2">BIOLOGY</td>
+                <td>TOTAL</td>
+            </tr>
+
+            <tr>
+                <td colspan="2"></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>THEORY</td>
+                <td>PR</td>
+                <td></td>
+                <td>THEORY</td>
+                <td>PR</td>
+                <td></td>
+                <td>THEORY</td>
+                <td>PR</td>
+                <td></td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td colspan="2" style="text-align: left; padding-left: 5px;">FULL MARKS</td>
+                <td>100</td>
+                <td>100</td>
+                <td>100</td>
+                <td>45</td>
+                <td>05</td>
+                <td>50</td>
+                <td>45</td>
+                <td>05</td>
+                <td>50</td>
+                <td>45</td>
+                <td>05</td>
+                <td>50</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td colspan="2" style="text-align: left; padding-left: 5px;">PASS MARKS</td>
+                <td>30</td>
+                <td>30</td>
+                <td>30</td>
+                <td>-</td>
+                <td>-</td>
+                <td>15</td>
+                <td>-</td>
+                <td>-</td>
+                <td>15</td>
+                <td>-</td>
+                <td>-</td>
+                <td>15</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td colspan="2" style="text-align: left; padding-left: 5px;">MARKS OBTAINED</td>
+                <td>51</td>
+                <td>68</td>
+                <td>88</td>
+                <td>25</td>
+                <td>03</td>
+                <td>28</td>
+                <td>22</td>
+                <td>04</td>
+                <td>26</td>
+                <td>18</td>
+                <td>04</td>
+                <td>22</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td colspan="5">SOCIAL SCIENCE</td>
+                <td colspan="6">COMPULSARY OPTIONAL</td>
+                <td rowspan="2">AGGERGATE</td>
+                <td rowspan="2">ENGLISH</td>
+                <td rowspan="2">RESULT</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td>SUBJECT</td>
+                <td>HIS</td>
+                <td>CIV</td>
+                <td>EED</td>
+                <td colspan="3">ADM</td>
+                <td>THEORY</td>
+                <td>PR</td>
+                <td>TOTAL</td>
+            </tr>
+
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>THEORY</td>
+                <td>PR</td>
+                <td>TOTAL</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td rowspan="3" style="vertical-align: top;">
+                    1ST DIV: 420<br>
+                    2ND DIV: 315<br>
+                    3RD DIV: 210
+                </td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td style="text-align: left; padding-left: 5px;">FULL MARKS</td>
+                <td>50</td>
+                <td>50</td>
+                <td>50</td>
+                <td>100</td>
+                <td>70</td>
+                <td>30</td>
+                <td>100</td>
+                <td>700</td>
+                <td>100</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td style="text-align: left; padding-left: 5px;">PASS MARKS</td>
+                <td>15</td>
+                <td>15</td>
+                <td>15</td>
+                <td>30</td>
+                <td>21</td>
+                <td>09</td>
+                <td>30</td>
+                <td>210</td>
+                <td>-</td>
+            </tr>
+
+            <tr style="font-weight: bold;">
+                <td style="text-align: left; padding-left: 5px;">MARKS OBTAINED</td>
+                <td>36</td>
+                <td>25</td>
+                <td>28</td>
+                <td>67</td>
+                <td colspan="3">67</td>
+                <td>439</td>
+                <td>66</td>
+                <td>1ST DIVN</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
